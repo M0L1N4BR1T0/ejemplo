@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Prueba</title>
+  <style>
+    /* ==== CSS ==== */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #c3ecb2, #7ddff8);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      font-size: 1.1em;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #357ab7;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9em;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- ==== HTML ==== -->
+  <h1>Bienvenido a mi página de prueba</h1>
+  <p>Esta página combina HTML, CSS y JavaScript.</p>
+  <button onclick="mostrarMensaje()">Haz clic para saludar</button>
+
+  <footer>Hecho por ChatGPT 💻</footer>
+
+  <!-- ==== JavaScript ==== -->
+  <script>
+    function mostrarMensaje() {
+      alert("¡Hola! Gracias por visitar esta página 😊");
+    }
+  </script>
+</body>
+</html>
